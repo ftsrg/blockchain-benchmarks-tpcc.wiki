@@ -1,6 +1,6 @@
-= Welcome to the blockchain-benchmarks-tpcc wiki!
+*Welcome to the blockchain-benchmarks-tpcc wiki!*
 
 .Publication sub-pages
 * link:acmsigapp22.adoc[Porting a benchmark with a classic workload to blockchain: TPC-C on Hyperledger Fabric]
-* link:dccs23.adoc[Towards Practical Runtime Verification of
+* link:Towards-Practical-Runtime-Verification-of-Cross-Organizational-Smart-Contracts[Towards Practical Runtime Verification of
 Cross-Organizational Smart Contracts]
