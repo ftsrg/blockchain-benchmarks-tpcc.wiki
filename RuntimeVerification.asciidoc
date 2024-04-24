@@ -1,3 +1,9 @@
 == Towards Practical Runtime Verification of Cross-Organizational Smart Contracts
 
-TBD
+Intro:
+Welcome to the Wiki section for our paper on "Runtime Verification of Cross-Organizational Smart Contracts". This paper proposes a practical approach for runtime verification of smart contracts on Hyperledger Fabric (HLF), a leading cross-organizational blockchain technology. Our research focuses on demonstrating the feasibility of applying runtime verification in consortial blockchain settings.
+We demonstrate our approach on an implementation of the TPC Benchmark C (TPC-C).
+
+We introduce a model-based system engineering methodology and architecture for developing enterprise smart contracts based on reusable domain-specific data models. Our approach facilitates runtime verification using the Java Modelling Language (JML) and the OpenJML tool. We evaluate our approach on a HLF implementation of the TPC-C benchmark, demonstrating its effectiveness in detecting common software faults.
+
+
