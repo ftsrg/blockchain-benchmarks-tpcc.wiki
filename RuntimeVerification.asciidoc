@@ -11,7 +11,7 @@ We introduce a model-based system engineering methodology and architecture for d
 Our HLF data mapper library called 'Hypernate' is available open source under the [ftsrg/hypernate](ftsrg/hypernate) GitHub repository.
 
 ### TPC-C Benchmark Implementation:
-The TPC-C implementation using Hypernate and associated artifacts and datasets can be found in the [ftsrg/blockchain-benchmarks-tpcc](ftsrg/blockchain-benchmarks-tpcc) repository.
+The TPC-C implementation using Hypernate and the associated artifacts and datasets are available under [ftsrg/blockchain-benchmarks-tpcc](ftsrg/blockchain-benchmarks-tpcc) repository.
 
 ## How to Use
 For instructions on how to utilize Hypernate and replicate our experiments, please refer to the documentation provided in [Hyperledger Fabric v2.x - Java](test-network/README.adoc).
