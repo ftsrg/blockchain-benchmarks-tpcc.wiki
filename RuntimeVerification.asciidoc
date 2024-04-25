@@ -1,4 +1,4 @@
-== Practical Runtime Verification of Cross-Organizational Smart Contracts
+# Practical Runtime Verification of Cross-Organizational Smart Contracts
 
 Welcome to the Wiki section for our paper on "Runtime Verification of Cross-Organizational Smart Contracts". 
 This paper proposes a practical approach for runtime verification of smart contracts on Hyperledger Fabric (HLF), a leading cross-organizational blockchain technology. Our research focuses on demonstrating the feasibility of applying runtime verification in consortial blockchain settings.
@@ -14,7 +14,7 @@ Our HLF data mapper library called Hypernate is available open source under the 
 The TPC-C implementation using Hypernate and associated artifacts and datasets can be found in the [ftsrg/blockchain-benchmarks-tpcc](ftsrg/blockchain-benchmarks-tpcc) repository.
 
 ## How to Use
-For instructions on how to utilize Hypernate and replicate our experiments, please refer to the documentation provided in [Hyperledger Fabric v2.x - Java](https://github.com/ftsrg/blockchain-benchmarks-tpcc/blob/master/smart-contract/hyperledger-fabric/v2/java/README.md).
+For instructions on how to utilize Hypernate and replicate our experiments, please refer to the documentation provided in [Hyperledger Fabric v2.x - Java](test-network/README.adoc).
 
 ## Reference format:
 This paper has not yet been published.
