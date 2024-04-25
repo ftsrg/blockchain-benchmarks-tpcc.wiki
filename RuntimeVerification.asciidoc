@@ -8,7 +8,7 @@ We introduce a model-based system engineering methodology and architecture for d
 ## Artifacts and Repositories
 
 ### Hypernate Repository:
-Our HLF data mapper library called Hypernate is available open source under the [ftsrg/hypernate](ftsrg/hypernate) GitHub repository.
+Our HLF data mapper library called 'Hypernate' is available open source under the [ftsrg/hypernate](ftsrg/hypernate) GitHub repository.
 
 ### TPC-C Benchmark Implementation:
 The TPC-C implementation using Hypernate and associated artifacts and datasets can be found in the [ftsrg/blockchain-benchmarks-tpcc](ftsrg/blockchain-benchmarks-tpcc) repository.
