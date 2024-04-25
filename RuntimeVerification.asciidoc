@@ -1,9 +1,20 @@
 == Towards Practical Runtime Verification of Cross-Organizational Smart Contracts
 
-Intro:
-Welcome to the Wiki section for our paper on "Runtime Verification of Cross-Organizational Smart Contracts". This paper proposes a practical approach for runtime verification of smart contracts on Hyperledger Fabric (HLF), a leading cross-organizational blockchain technology. Our research focuses on demonstrating the feasibility of applying runtime verification in consortial blockchain settings.
-We demonstrate our approach on an implementation of the TPC Benchmark C (TPC-C).
+Welcome to the Wiki section for our paper on "Runtime Verification of Cross-Organizational Smart Contracts". 
+This paper proposes a practical approach for runtime verification of smart contracts on Hyperledger Fabric (HLF), a leading cross-organizational blockchain technology. Our research focuses on demonstrating the feasibility of applying runtime verification in consortial blockchain settings.
 
-We introduce a model-based system engineering methodology and architecture for developing enterprise smart contracts based on reusable domain-specific data models. Our approach facilitates runtime verification using the Java Modelling Language (JML) and the OpenJML tool. We evaluate our approach on a HLF implementation of the TPC-C benchmark, demonstrating its effectiveness in detecting common software faults.
+We introduce a model-based system engineering methodology and architecture for developing enterprise smart contracts emphasizing on reusable domain-specific data models. Our approach facilitates runtime verification using the Java Modelling Language (JML) and the OpenJML tool. We evaluate our approach on a HLF implementation of the TPC-C benchmark, demonstrating its effectiveness in detecting common software faults and its acceptable overhead.
 
+## Artifacts and Repositories
 
+### Hypernate Repository:
+Our HLF data mapper library called Hypernate is available open source under the ftsrg/hypernate GitHub repository.
+
+### TPC-C Benchmark Implementation:
+The TPC-C implementation using Hypernate and associated artifacts and datasets can be found in the ftsrq/blockchain-benchmarks-tpcc repository.
+
+## How to Use
+For instructions on how to utilize Hypernate and replicate our experiments, please refer to the documentation provided in ftsrq/blockchain-benchmarks-tpcc/smart-contract/hyperledger-fabric/v2/java.
+
+## Reference format:
+This paper has not yet been published.
