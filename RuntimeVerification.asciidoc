@@ -14,6 +14,15 @@ Our HLF data mapper library called 'Hypernate' is available open source under th
 The TPC-C implementation using Hypernate and the associated artifacts and datasets are available under https://github.com/ftsrg/blockchain-benchmarks-tpcc[ftsrg/blockchain-benchmarks-tpcc] repository. Our TPC-C implementation is in the form of a Hyperledger Fabric v2 chaincode, written in Java and available at https://github.com/ftsrg/blockchain-benchmarks-tpcc/tree/master/smart-contract/hyperledger-fabric/v2/java[smart-contract/hyperledger-fabric/v2/java], ported from the original https://github.com/ftsrg/blockchain-benchmarks-tpcc/tree/master/smart-contract/hyperledger-fabric/v1/javascript[JavaScript] implementation. 
 
 
+###
+Model Transformation and Code Generation
+We used Sparx Systems’ https://sparxsystems.com/[Enterprise Architect (EA)] (version 16.1) for UML modeling and code generation.
+
+EA provides a templating engine for model transformation and code generation for several programming languages. We significantly extended the built-in Java code templates and defined two new target languages: JavaHypernate, which generates https://github.com/ftsrg/blockchain-benchmarks-tpcc/tree/master/smart-contract/hyperledger-fabric/v2/java/src/main/java/hu/bme/mit/ftsrg/chaincode/tpcc/data/entity[Java classes] that are, in fact, Hypernate entities, and JavaJML, which generates the JML specifications for the same classes based on the constraints defined in the model.
+
+To generate the Hypernate entity classes, one has to select the JavaHypernate language and select the target .java file paths. To
+generate the JML specs, the language has to be changed to JavaJML, and another path (usually inside a specs/ subdirectory) should be selected for the .jml files.
+
 ## How to Use
 For instructions on how to utilize Hypernate and replicate our experiments, please refer to the documentation provided https://github.com/ftsrg/blockchain-benchmarks-tpcc/blob/master/test-network/README.adoc[HERE] on how to configure Fablo test network and invoking the chaincode.
 
