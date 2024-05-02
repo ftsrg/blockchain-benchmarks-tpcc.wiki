@@ -16,6 +16,8 @@ The TPC-C implementation using Hypernate and the associated artifacts and datase
 
 ## How to Use
 For instructions on how to utilize Hypernate and replicate our experiments, please refer to the documentation provided https://github.com/ftsrg/blockchain-benchmarks-tpcc/blob/master/test-network/README.adoc[HERE] on how to configure Fablo test network and invoking the chaincode.
+
+
 This project uses Gradle as its build system. Refer to this https://github.com/ftsrg/blockchain-benchmarks-tpcc/blob/master/smart-contract/hyperledger-fabric/v2/java/README.md[documentation] for build instructions.
 
 ## Reference format:
