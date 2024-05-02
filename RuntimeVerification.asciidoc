@@ -8,13 +8,15 @@ We introduce a model-based system engineering methodology and architecture for d
 ## Artifacts and Repositories
 
 ### Hypernate Repository:
-Our HLF data mapper library called 'Hypernate' is available open source under the  [ftsrg/hypernate](ftsrg/hypernate) GitHub repository.
+Our HLF data mapper library called 'Hypernate' is available open source under the  https://github.com/ftsrg/hypernate[ftsrg/hypernate] GitHub repository.
 
 ### TPC-C Benchmark Implementation:
-The TPC-C implementation using Hypernate and the associated artifacts and datasets are available under [ftsrg/blockchain-benchmarks-tpcc](ftsrg/blockchain-benchmarks-tpcc) repository.
+The TPC-C implementation using Hypernate and the associated artifacts and datasets are available under https://github.com/ftsrg/blockchain-benchmarks-tpcc[ftsrg/blockchain-benchmarks-tpcc] repository. Our TPC-C implementation is in the form of a Hyperledger Fabric v2 chaincode, written in Java and available at https://github.com/ftsrg/blockchain-benchmarks-tpcc/tree/master/smart-contract/hyperledger-fabric/v2/java[smart-contract/hyperledger-fabric/v2/java], ported from the original https://github.com/ftsrg/blockchain-benchmarks-tpcc/tree/master/smart-contract/hyperledger-fabric/v1/javascript[JavaScript] implementation. 
+
 
 ## How to Use
-For instructions on how to utilize Hypernate and replicate our experiments, please refer to the documentation provided in [Hyperledger Fabric v2.x - Java](test-network/README.adoc).
+For instructions on how to utilize Hypernate and replicate our experiments, please refer to the documentation provided https://github.com/ftsrg/blockchain-benchmarks-tpcc/blob/master/test-network/README.adoc[HERE] on how to configure Fablo test network and invoking the chaincode.
+This project uses Gradle as its build system. Refer to this https://github.com/ftsrg/blockchain-benchmarks-tpcc/blob/master/smart-contract/hyperledger-fabric/v2/java/README.md[documentation] for build instructions.
 
 ## Reference format:
 This paper has not yet been published.
